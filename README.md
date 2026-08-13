@@ -2,7 +2,7 @@
 
 Automacao em Python que le emails do Gmail, classifica mensagens com IA e envia um resumo estruturado via Telegram. O projeto foi criado para reduzir triagem manual de caixa de entrada e monitorar mensagens relevantes, especialmente vagas, treinamentos, eventos, newsletters e alertas financeiros.
 
-## Visao Geral
+## Visão Geral
 
 O fluxo combina Gmail API, regras de classificacao, Groq/Llama, cache de deduplicacao e GitHub Actions. A cada execucao, os emails recentes sao coletados, analisados, categorizados e enviados em formato de digest.
 
